@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="icon" type="image/x-icon" href="../fotos/logo.png">
+    <title>Humanas</title>
+</head>
+
+<body>
+
+    <header class="nav-bar">
+        <a href="../index.html"><img class="logo" src="../fotos/logo.png" alt="Minha_Logo"></a>
+        <nav>
+            <ul class="topic">
+                <li><a href="../index.html">Início</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn" onclick="toggleMenu(event, 'dropdown-menu')">Ensino Médio<span
+                            class="drseta">▼</span></a>
+                    <div class="dropdown-conteudo" id="dropdown-menu">
+                        <a href="linguagens.html">Linguagens</a>
+                        <a href="matematica.html">Matemática</a>
+                        <a href="ciencias.html">Ciências da Natureza</a>
+                        <a href="humanas.html">Ciências Humanas</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="dropbt" onclick="toggleMenu(event, 'dropdown-men')">Técnico<span
+                            class="drseta">▼</span></a>
+                    <div class="dropdown-cont" id="dropdown-men">
+                        <a href="modelagem.html">Modelagem de Sistemas</a>
+                        <a href="iot.html">Internet das Coisas</a>
+                        <a href="banco.html">Banco de Dados</a>
+                        <a href="aplicativos.html">Programação de Aplicativos</a>
+                        <a href="desenvolvimento.html">Desenvolvimento de Sistemas</a>
+                        <a href="testesistemas.html">Teste de Sistemas</a>
+                        <a href="implementacao.html">Implementação de Sistemas</a>
+                    </div>
+                </li>
+                <li><a href="../atividades-extras.html">Atividades Extras</a></li>
+                <li><a href="#Contatos">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="banner"><img src="../fotos/banner-humanas.png" alt="humanas"></div>
+
+    <div class="botoes-trimestre">
+        <button class="btn-trimestre" onclick="mostrarTrimestre(1)">1º Trimestre</button>
+        <button class="btn-trimestre" onclick="mostrarTrimestre(2)">2º Trimestre</button>
+        <button class="btn-trimestre" onclick="mostrarTrimestre(3)">3º Trimestre</button>
+    </div>
+
+    <div class="card">
+
+    <!-- ==================== 1º TRIMESTRE ==================== -->
+
+        <div id="tri1" class="trimestre">
+            <section class="materia-secao">
+                <h2 class="humanas-titulo1"><b>Geopolítica</b></h2>
+                <div class="materia-layout">
+                    <div class="materia-media">
+                        <div class="activity-wrapper"
+                            style="box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px;">
+                            <iframe class="activity-iframe" loading="lazy" title="Geopolítica - apresentação"
+                                src="https://www.canva.com/design/DAHBMxg2PK8/kD4ZcsFvssbckzZm6y5u6A/view?embed"
+                                allowfullscreen></iframe>
+                        </div>
+                        <div class="bnt-cv">
+                            <a class="bnt-link"
+                                href="https://www.canva.com/design/DAHBMxg2PK8/kD4ZcsFvssbckzZm6y5u6A/view?utm_content=DAHBMxg2PK8&utm_campaign=designshare&utm_medium=embeds&utm_source=link"
+                                target="_blank" rel="noopener noreferrer">Ver Atividade</a>
+                        </div>
+                    </div>
+                    <div class="materia-texto">
+                        <section>
+                            <h2 class="humanas-descriçao1">Descrição:</h2>
+                            <p class="humanas-texto1">Atividade de pesquisa desenvolvida com foco na análise geográfica,
+                                social,
+                                econômica e política da Grécia, buscando compreender como o país se estrutura
+                                internamente e
+                                qual é seu papel no cenário internacional. O trabalho envolveu a construção de um
+                                panorama
+                                completo do país, desde aspectos históricos e forma de governo até indicadores atuais de
+                                desenvolvimento. Eu gostei bastante da proposta da atividade e da forma que foi
+                                desenvolvida,
+                                aprendi o conteúdo de forma leve e clara.</p>
+                        </section>
+                        <section>
+                            <h2 class="humanas-descriçao1">Habilidades:</h2>
+                            <p class="humanas-texto1">C1 – Compreender processos históricos, sociais e geográficos nos
+                                diversos
+                                aspectos da vida em sociedade
+                                <br>.
+                                H1 - Reconhecer o processo de formação do indivíduo nos aspectos históricos,
+                                geográficos,
+                                sociais e filosóficos.
+                                <br>
+                                H2 - Compreender o processo de socialização do indivíduo, considerando os princípios do
+                                pensamento e da lógica.
+                                <br>
+                                H3 - Compreender as relações de poder entre os diversos grupos sociais.
+                                <br>
+                                H4 - Compreender mudanças e permanências ao longo do tempo na constituição da sociedade.
+                                <br>
+                                H5 - Analisar criticamente os aspectos políticos, econômicos e sociais relacionados à
+                                formação
+                                da sociedade no Brasil e no mundo.
+                            </p>
+                        </section>
+                    </div>
+                </div>
+            </section>
+
+            <br>
+            <hr>
+            </br>
+
+            <!-- 2 Atividade -->
+
+            <section class="materia-secao">
+                <h2 class="humanas-titulo1"><b>A Grande Guerra</b></h2>
+                <div class="materia-layout">
+                    <div class="materia-media">
+                        <div class="activity-wrapper"
+                            style="box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px;">
+                            <iframe class="activity-iframe" loading="lazy" title="A Grande Guerra - apresentação"
+                                src="https://www.canva.com/design/DAHFt_6U3qw/baasB9ybzgcsMk2eOAjJMQ/view?embed"
+                                allowfullscreen></iframe>
+                        </div>
+                        <div class="bnt-cv">
+                            <a class="bnt-link"
+                                href="https://www.canva.com/design/DAHFt_6U3qw/baasB9ybzgcsMk2eOAjJMQ/view?utm_content=DAHFt_6U3qw&utm_campaign=designshare&utm_medium=embeds&utm_source=link"
+                                target="_blank" rel="noopener noreferrer">Ver Atividade</a>
+                        </div>
+                    </div>
+                    <div class="materia-texto">
+                        <section>
+                            <h2 class="humanas-descriçao1">Descrição:</h2>
+                            <p class="humanas-texto1">A atividade sobre A Grande Guerra apresentou contexto histórico,
+                                causas e
+                                consequências do conflito, com análise visual em slides.</p>
+                        </section>
+                        <section>
+                            <h2 class="humanas-descriçao1">Habilidades:</h2>
+                            <p class="humanas-texto1">
+                                C3 - H15 - Reconhecer os movimentos sociais e sua representação da coletividade como
+                                elemento de
+                                transformação da realidade social, política, econômica e cultural.
+                                <br>
+                                H16 – Compreender a relação
+                                entre ciência, tecnologia e sociedade e os efeitos dessa relação no contexto social,
+                                político e
+                                econômico.
+                                <br>
+                                H20 – Implementar ações de proteção ou recuperação ambiental com base em princípios,
+                                leis e
+                                iniciativas de desenvolvimento sustentável.
+                                <br>
+                                C6 - H39 – Relacionar o papel das instituições sociais às soluções para problemas
+                                políticos,
+                                econômicos, sociais e ambientais no contexto da sociedade brasileira.
+                            </p>
+                        </section>
+                    </div>
+                </div>
+            </section>
+
+            <br>
+            <hr>
+            </br>
+
+            <!-- 3 ATIVIDADE -->
+
+            <section class="materia-secao">
+                <h2 class="humanas-titulo1"><b>A Grande Guerra</b></h2>
+                <div class="materia-layout">
+                    <div class="materia-media">
+                        <div class="activity-wrapper"
+                            style="box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px;">
+                            <iframe class="activity-iframe" loading="lazy" title="A Grande Guerra - Padlet"
+                                src="https://padlet.com/embed/uktqd09r7ikdkg9/slideshow?autoplay=1&loop=1&duration=30"
+                                allowfullscreen></iframe>
+                        </div>
+                        <div class="bnt-cv">
+                            <a class="bnt-link"
+                                href="https://www.canva.com/design/DAHFt_6U3qw/baasB9ybzgcsMk2eOAjJMQ/view?utm_content=DAHFt_6U3qw&utm_campaign=designshare&utm_medium=embeds&utm_source=link"
+                                target="_blank" rel="noopener noreferrer">Ver Atividade</a>
+                        </div>
+                    </div>
+                    <div class="materia-texto">
+                        <section>
+                            <h2 class="humanas-descriçao1">Descrição:</h2>
+                            <p class="humanas-texto1">A atividade sobre A Grande Guerra apresentou contexto histórico,
+                                causas e
+                                consequências do conflito, com análise visual em slides.</p>
+                        </section>
+                        <section>
+                            <h2 class="humanas-descriçao1">Habilidades:</h2>
+                            <p class="humanas-texto1">
+                                C3 - H15 - Reconhecer os movimentos sociais e sua representação da coletividade como
+                                elemento de
+                                transformação da realidade social, política, econômica e cultural.
+                                <br>
+                                H16 – Compreender a relação
+                                entre ciência, tecnologia e sociedade e os efeitos dessa relação no contexto social,
+                                político e
+                                econômico.
+                                <br>
+                                H20 – Implementar ações de proteção ou recuperação ambiental com base em princípios,
+                                leis e
+                                iniciativas de desenvolvimento sustentável.
+                            </p>
+                        </section>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- 2 TRIMESTRE -->
+
+        <div id="tri2" class="trimestre" style="display:none;">
+            <section class="materia-secao">
+                <h2 class="humanas-titulo1"><b>Dossiê histórico</b></h2>
+                <div class="materia-layout">
+                    <div class="materia-media">
+                        <div class="activity-wrapper"
+                            style="box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px;">
+                            <iframe class="activity-iframe" loading="lazy" title="A Grande Guerra - Padlet"
+                                src="https://www.canva.com/design/DAHOVNj2eFE/Sm9AgsEcY72zqyIy7Qjmng/view?embed"
+                                allowfullscreen></iframe>
+                        </div>
+                        <div class="bnt-cv">
+                            <a class="bnt-link"
+                                href="https://www.canva.com/design/DAHOVNj2eFE/Sm9AgsEcY72zqyIy7Qjmng/view"
+                                target="_blank" rel="noopener noreferrer">Ver Atividade</a>
+                        </div>
+                        <div class="activity-wrapper"
+                            style="box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px;">
+                            <iframe class="activity-iframe" loading="lazy" title="A Grande Guerra - Padlet"
+                                src="https://www.canva.com/design/DAHOmpu_mjc/yn6CX5qSfHgjH0tbgx-rpg/view?embed"
+                                allowfullscreen></iframe>
+                        </div>
+                        <div class="bnt-cv">
+                            <a class="bnt-link"
+                                href="https://www.canva.com/design/DAHOmpu_mjc/yn6CX5qSfHgjH0tbgx-rpg/view"
+                                target="_blank" rel="noopener noreferrer">Ver Atividade</a>
+                        </div>
+                    </div>
+                    <div class="materia-texto">
+                        <section>
+                            <h2 class="humanas-descriçao1">Descrição:</h2>
+                            <p class="humanas-texto1">Nesta atividade, escolhemos abordar dois acontecimentos marcantes
+                                da Segunda Guerra Mundial: o Holocausto e as bombas atômicas lançadas sobre Hiroshima e
+                                Nagasaki. O objetivo é compreender o contexto histórico desses acontecimentos, suas
+                                principais causas e consequências, além de refletir sobre os impactos humanos, sociais e
+                                políticos que deixaram na história mundial.
+                                <br>
+                                <br>
+                                A atividade foi bem instruída e concluida, consegui absorver os assuntos de forma leve e
+                                descontraida!
+                            </p>
+                        </section>
+                        <section>
+                            <h2 class="humanas-descriçao1">Habilidades:</h2>
+                            <p class="humanas-texto1"> LEMBRAR LUCAS E MARCUS.
+                            </p>
+                        </section>
+                    </div>
+                </div>
+            </section>
+
+            <br>
+            <hr>
+            </br>
+
+            <!-- 2 ATIVIDADE -->
+            <section class="materia-secao">
+                <h2 class="humanas-titulo1"><b>Temas Contenporâneos</b></h2>
+                <div class="materia-layout">
+                    <div class="materia-media">
+                        <div class="activity-wrapper"
+                            style="box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px;">
+                            <iframe class="activity-iframe" loading="lazy" title="A Grande Guerra - Padlet"
+                                src="https://www.canva.com/design/DAHR4q2h35w/AFD2Asu3Bs9v4O-R_dhcmg/view?embed"
+                                allowfullscreen></iframe>
+                        </div>
+                        <div class="bnt-cv">
+                            <a class="bnt-link"
+                                href="https://www.canva.com/design/DAHR4q2h35w/AFD2Asu3Bs9v4O-R_dhcmg/view"
+                                target="_blank" rel="noopener noreferrer">Ver Atividade</a>
+                        </div>
+                    </div>
+                    <div class="materia-texto">
+                        <section>
+                            <h2 class="humanas-descriçao1">Descrição:</h2>
+                            <p class="humanas-texto1">Nesta atividade, abordamos o assunto dos direitos das mulheres no
+                                Afeganistão. Discursando sobre a trajetória, linha do tempo, como são os casamentos,
+                                regras que devem seguir e suas vestimentas do dia a dia. A execusão da atividade me
+                                ajudou a compreender mais sobre como é a realidade dessas mulheres e como é o dia a dia
+                                delas, consegui captar o trabalhos dos outros colegas de forma clara.
+                            </p>
+                        </section>
+                        <section>
+                            <h2 class="humanas-descriçao1">Habilidades:</h2>
+                            <p class="humanas-texto1">
+                                H30 – Analisar as lutas sociais e conquistas obtidas no que se refere às mudanças nas
+                                legislações ou nas políticas públicas.
+                                <br>
+                                <br>
+                                H39 – Relacionar o papel das instituições sociais às soluções para problemas políticos,
+                                econômicos, sociais e ambientais no contexto da sociedade brasileira e do mundo.
+                                <br>
+                                <br>
+                                H40 – Analisar o processo de formação das instituições sociais e políticas,
+                                compreendendo seu papel na sociedade.
+                            </p>
+                        </section>
+                    </div>
+                </div>
+            </section>
+
+            <br>
+            <hr>
+            </br>
+
+            <!-- 3 ATIVIDADE -->
+            <section class="materia-secao">
+                <h2 class="humanas-titulo1"><b>Cinema e Totalitarismo</b></h2>
+                <div class="materia-layout">
+                    <div class="materia-media">
+                        <div class="activity-wrapper"
+                            style="box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px;">
+                            <iframe class="activity-iframe" loading="lazy" title="A Grande Guerra - Padlet"
+                                src="https://www.canva.com/design/DAHJvHNWHSo/vY0lSPitHlOJ_lu1xnwmTA/view?embed"
+                                allowfullscreen></iframe>
+                        </div>
+                        <div class="bnt-cv">
+                            <a class="bnt-link"
+                                href="https://www.canva.com/design/DAHJvHNWHSo/vY0lSPitHlOJ_lu1xnwmTA/view"
+                                target="_blank" rel="noopener noreferrer">Ver Atividade</a>
+                        </div>
+                    </div>
+                    <div class="materia-texto">
+                        <section>
+                            <h2 class="humanas-descriçao1">Descrição:</h2>
+                            <p class="humanas-texto1">Está atividade tem como objetivo retratar o conceito de
+                                Totalitarismo apresentado em obras cinematográficas. Escolhemos o filme <i>Jogos
+                                    vorazes: a saga.</i> para reslizar a atividade, escolhendo cenas que condiziam com o
+                                tema. A atividade foi uma das minhas favoritas, visto que podiamos falar de filmes e
+                                séries que gostamos.</p>
+                        </section>
+                        <section>
+                            <h2 class="humanas-descriçao1">Habilidades:</h2>
+                            <p class="humanas-texto1">
+                                H10 – Compreender as transformações no mundo do trabalho, geradas por mudanças na ordem
+                                econômica.
+                                <br>
+                                <br>
+                                H22 – Analisar, na perspectiva humana e social, as principais características e
+                                dinâmicas dos fluxos da sociedade.
+                                <br>
+                                <br>
+                                H26 – Comparar pontos de vista e ações práticas do indivíduo ou grupo social em
+                                diferentes contextos.
+                                <br>
+                                <br>
+                                H27 – Analisar hipóteses e questões ambientais, sociais, econômicas, políticas e
+                                culturais, a partir de leituras e debates.
+                            </p>
+                        </section>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div id="tri3" class="trimestre" style="display:none;">
+            <section class="materia-secao">
+                <h2 class="humanas-titulo1"><b>Cinema e Totalitarismo</b></h2>
+                <div class="materia-layout">
+                    <div class="materia-media">
+                        <div class="activity-wrapper"
+                            style="box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px;">
+                            <iframe class="activity-iframe" loading="lazy" title="A Grande Guerra - Padlet"
+                                src="https://www.canva.com/design/DAHatuOsaMA/qis1Wb1NzAa1St7ZWGC6IQ/view?embed"
+                                allowfullscreen></iframe>
+                        </div>
+                        <div class="bnt-cv">
+                            <a class="bnt-link"
+                                href="https://www.canva.com/design/DAHatuOsaMA/qis1Wb1NzAa1St7ZWGC6IQ/view?embed"
+                                target="_blank" rel="noopener noreferrer">Ver Atividade</a>
+                        </div>
+                    </div>
+                    <div class="materia-texto">
+                        <section>
+                            <h2 class="humanas-descriçao1">Descrição:</h2>
+                            <p class="humanas-texto1"></p>
+                        </section>
+                        <section>
+                            <h2 class="humanas-descriçao1">Habilidades:</h2>
+                            <p class="humanas-texto1">
+                                H36 – Propor interpretações e soluções para problemas identificados no contexto social
+                                brasileiro;
+                                <br>
+                                <br>
+                                H39 – Relacionar o papel das instituições sociais às soluções para problemas políticos,
+                                econômicos, sociais e ambientais no contexto da sociedade brasileira;
+                                <br>
+                                <br>
+                                H40 – Analisar o processo de formação das instituições sociais e políticas,
+                                compreendendo seu papel na sociedade.
+                            </p>
+                        </section>
+                    </div>
+                </div>
+            </section>
+
+                      <section class="materia-secao">
+                <h2 class="humanas-titulo1"><b>Cinema e Totalitarismo</b></h2>
+                <div class="materia-layout">
+                    <div class="materia-media">
+                        <div class="activity-wrapper"
+                            style="box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px;">
+                            <iframe class="activity-iframe" loading="lazy" title="A Grande Guerra - Padlet"
+                                src="https://www.canva.com/design/DAHatuOsaMA/qis1Wb1NzAa1St7ZWGC6IQ/view?embed"
+                                allowfullscreen></iframe>
+                        </div>
+                        <div class="bnt-cv">
+                            <a class="bnt-link"
+                                href="https://www.canva.com/design/DAHatuOsaMA/qis1Wb1NzAa1St7ZWGC6IQ/view?embed"
+                                target="_blank" rel="noopener noreferrer">Ver Atividade</a>
+                        </div>
+                    </div>
+                    <div class="materia-texto">
+                        <section>
+                            <h2 class="humanas-descriçao1">Descrição:</h2>
+                            <p class="humanas-texto1"></p>
+                        </section>
+                        <section>
+                            <h2 class="humanas-descriçao1">Habilidades:</h2>
+                            <p class="humanas-texto1"></p>
+                        </section>
+                    </div>
+                </div>
+            </section>
+
+                      <section class="materia-secao">
+                <h2 class="humanas-titulo1"><b>Cinema e Totalitarismo</b></h2>
+                <div class="materia-layout">
+                    <div class="materia-media">
+                        <div class="activity-wrapper"
+                            style="box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px;">
+                            <iframe class="activity-iframe" loading="lazy" title="A Grande Guerra - Padlet"
+                                src="https://www.canva.com/design/DAHatuOsaMA/qis1Wb1NzAa1St7ZWGC6IQ/view?embed"
+                                allowfullscreen></iframe>
+                        </div>
+                        <div class="bnt-cv">
+                            <a class="bnt-link"
+                                href="https://www.canva.com/design/DAHatuOsaMA/qis1Wb1NzAa1St7ZWGC6IQ/view?embed"
+                                target="_blank" rel="noopener noreferrer">Ver Atividade</a>
+                        </div>
+                    </div>
+                    <div class="materia-texto">
+                        <section>
+                            <h2 class="humanas-descriçao1">Descrição:</h2>
+                            <p class="humanas-texto1"></p>
+                        </section>
+                        <section>
+                            <h2 class="humanas-descriçao1">Habilidades:</h2>
+                            <p class="humanas-texto1">
+                            </p>
+                        </section>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </div>
+
+    <footer id="Contatos">
+        <h3>Contatos</h3>
+        <ul>
+            <li><a href="https://www.linkedin.com/in/j%C3%BAlia-ver%C3%ADssimo-a269a0380/" target="_blank"><img
+                        class="logo-icon" src="../fotos/linkedin.png" alt="LinkedIn"></a></li>
+            <li><a href="https://www.instagram.com/jufalcaov/" target="_blank"><img class="logo-icon"
+                        src="../fotos/instagram.png" alt="Instagram"></a></li>
+            <li><a href="https://github.com/juliaverissimo" target="_blank"><img class="logo-icon"
+                        src="../fotos/github.png" alt="GitHub"></a></li>
+        </ul>
+        &copy; Site desenvolvido por Júlia Veríssimo, com fins educativos. Todos os direitos reservados.
+    </footer>
+    <script src="../script.js"></script>
+
+</body>
+
+</html>

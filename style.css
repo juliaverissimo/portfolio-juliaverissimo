@@ -1,0 +1,915 @@
+/* =========================================
+   1. GERAL & RESET
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background-color: rgb(255, 240, 240);
+    overflow-x: hidden;
+}
+
+/* =========================================
+   2. CABEÇALHO (HEADER) & TOPO
+   ========================================= */
+.logo {
+    height: 80px;
+    width: auto;
+}
+
+.nav-bar {
+    background-color: rgb(97, 29, 29, 0.9);
+    color: aliceblue;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(5px);
+}
+
+.topic {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 30px;
+}
+
+.topic a {
+    text-decoration: none;
+    color: aliceblue;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.topic a:hover {
+    color: #a83649;
+}
+
+/* Dropdown */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown .drseta {
+    font-size: 10px;
+    margin-left: 5px;
+    vertical-align: middle;
+}
+
+/* Dropdown - Ensino Médio */
+.dropdown-conteudo {
+    display: none;
+    position: absolute;
+    background-color: #9e1111;
+    min-width: 190px;
+    box-shadow: 0px 8px 16px 0px rgba(243, 37, 37, 0.2);
+    border-radius: 4px;
+    overflow: hidden;
+    z-index: 1;
+    margin-top: 15px;
+}
+
+.dropdown-conteudo a {
+    color: white !important;
+    padding: 12px 16px;
+    display: block;
+    font-size: 15px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.dropdown-conteudo a:hover {
+    background-color: #7a1111;
+    color: #d37575 !important;
+}
+
+.dropdown-conteudo.mostrar {
+    display: block;
+}
+
+/* Dropdown - Técnico */
+.dropdown-cont {
+    display: none;
+    position: absolute;
+    background-color: #992d2d;
+    min-width: 190px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+    overflow: hidden;
+    z-index: 1;
+    margin-top: 15px;
+}
+
+.dropdown-cont a {
+    color: white !important;
+    padding: 12px 16px;
+    display: block;
+    font-size: 15px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.dropdown-cont a:hover {
+    background-color: #7a1111;
+    color: #d37575 !important;
+}
+
+.dropdown-cont.mostrar {
+    display: block;
+}
+
+/* =========================================
+    CARD CARD CARD CARD CARD CARD CARD CARD 
+   ========================================= */
+.card {
+    background-color: white;
+    width: 95%;
+    height: fit-content;
+    align-items: center;
+    margin: auto;
+    padding: 2%;
+    border-radius: 45px;
+}
+
+
+
+/* =========================================
+   3. CONTEÚDO PRINCIPAL (Sobre mim)
+   ========================================= */
+.sobre-mim {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    width: 80%;
+    margin: 0 auto 60px auto;
+}
+
+.texto {
+    color: rgb(77, 7, 7);
+    font-size: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    width: 45%;
+    font-weight: 700;
+    text-align: justify;
+}
+
+.texto h2 {
+    color: rgb(97, 29, 29);
+    font-size: 50px;
+    font-weight: 800;
+    margin-bottom: 35px;
+    text-align: left;
+}
+
+.foto-perfil {
+    width: 35%;
+    display: flex;
+    justify-content: center;
+}
+
+.foto-perfil img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    object-fit: cover;
+}
+
+/* =========================================
+   4. OBJETIVOS
+   ========================================= */
+.tituloob {
+    color: rgb(97, 29, 29);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 200;
+    text-align: center;
+    margin-bottom: 15px;
+    margin-top: 25px;
+}
+
+.textoob {
+    margin-bottom: 20px;
+    margin-top: 15px;
+}
+/* =========================================
+   5. CURRÍCULO
+   ========================================= */
+.curriculo {
+    color: rgb(97, 29, 29);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 200;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.container-cv {
+    width: 100%;
+    max-width: 620px;
+    height: 400px;
+    margin: 20px auto;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+}
+
+.info {
+    width: calc(100% + 25px);
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+.bnt-cv {
+    text-align: center;
+}
+
+.bnt-link {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: rgb(97, 29, 29);
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.bnt-link:hover {
+    background-color: rgb(143, 90, 90);
+    color: rgb(48, 9, 9);
+}
+
+/* =========================================
+   6. PORTFÓLIO 2º ANO
+   ========================================= */
+.portfolio {
+    color: rgb(97, 29, 29);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 200;
+    text-align: center;
+    margin: 45px;
+}
+
+.container-pf {
+    width: 100%;
+    max-width: 620px;
+    height: 400px;
+    margin: 79px auto;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #dd0b0b;
+}
+
+.pf-img {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+/* =========================================
+   Activity embed wrapper (padrão médio para atividades)
+   - Uso: envolver o <iframe> em <div class="activity-wrapper"> e dar ao iframe a classe .activity-iframe
+   - Mantém proporção 16:9 e largura máxima para um tamanho médio
+   ========================================= */
+.activity-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 820px; /* largura máxima (médio-grande), ajuste se quiser menor */
+    margin: 1.4em auto;
+}
+.activity-wrapper::before {
+    content: "";
+    display: block;
+    padding-top: 56.25%; /* 16:9 */
+}
+.activity-iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* =========================================
+   7. BOTÕES TRIMESTRE
+   ========================================= */
+.botoes-trimestre {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.btn-trimestre {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: rgb(97, 29, 29);
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    margin: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-trimestre:hover {
+    background-color: rgb(143, 90, 90);
+    color: rgb(48, 9, 9);
+}
+
+/* =========================================
+   8. RODAPÉ (FOOTER)
+   ========================================= */
+footer {
+    background-color: rgb(97, 29, 29);
+    padding: 20px 10px;
+    margin-top: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+footer h3 {
+    color: #ffffff;
+    margin: 0;
+    font-size: 20px;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+footer ul li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+footer ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer .logo-icon {
+    margin-top: 5px;
+    margin-bottom: 20px;
+    width: 50px;
+    height: 50px;
+    vertical-align: middle;
+    transition: filter 0.3s ease;
+}
+
+/* =========================================
+   9. HUMANAS 
+   ========================================= */
+.humanas-titulo1 {
+    color: rgb(97, 29, 29);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 40px;
+    font-weight: 200;
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 25px;
+}
+
+.humanas-titulo1 b,
+.humanas-titulo1 strong {
+    font-weight: 700;
+}
+
+.humanas-texto1 {
+    color: rgb(0, 0, 0);
+    font-size: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    width: 80%;
+    font-weight: 700;
+    text-align: center;
+    margin: auto;
+}
+
+.humanas-descriçao1 {
+    color: rgb(97, 29, 29);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 200;
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 25px;
+}
+
+.activity-image {
+    width: 100%;
+    max-width: 820px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+/* =========================================
+   10. LAYOUT ATIVIDADE (imagem à esquerda, descrição à direita)
+   - .materia-layout: container em duas colunas (flex)
+   - .materia-media:  coluna esquerda (imagem/iframe + botão)
+   - .materia-texto:  coluna direita (descrição + habilidades)
+   - Em telas pequenas as colunas empilham (imagem acima)
+   ========================================= */
+.materia-layout {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 40px;
+    width: 100%;
+}
+
+.materia-media {
+    flex: 1 1 45%;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.materia-texto {
+    flex: 1 1 45%;
+    min-width: 280px;
+}
+
+/* Dentro da coluna de texto, textos e títulos ficam alinhados à esquerda */
+.materia-texto .humanas-texto1 {
+    width: 100%;
+    text-align: justify;
+    margin: 0;
+}
+
+.materia-texto .humanas-descriçao1 {
+    text-align: left;
+}
+
+.materia-media .activity-wrapper {
+    margin: 0 auto 1.4em auto;
+    width: 100%;
+}
+
+.materia-media .bnt-cv {
+    text-align: center;
+    margin-top: 5px;
+}
+
+/* Responsividade: empilha as colunas em telas menores */
+@media (max-width: 768px) {
+    .materia-layout {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .materia-media,
+    .materia-texto {
+        flex: 1 1 100%;
+        min-width: 0;
+        width: 100%;
+    }
+}
+
+.carousel {
+  position: relative;
+  width: 100%;
+  max-width: 820px; /* mesmo tamanho dos slides/atividades das outras páginas */
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+/* Mantém o carousel sempre na proporção 16:9 dos slides das outras páginas */
+.carousel::before {
+  content: "";
+  display: block;
+  padding-top: 56.25%; /* 16:9 */
+}
+
+.carousel-slides {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.4s ease-in-out;
+}
+
+.carousel-slides img {
+  width: 100%;
+  height: 100%;
+  flex-shrink: 0;
+  object-fit: cover; /* preenche o quadro sem distorcer a foto */
+}
+
+.btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  font-size: 18px;
+  padding: 12px 16px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/* =========================================================
+   TEMA MODERNO — sobrescreve as regras anteriores
+   Paleta: vinho #611D1D (cor dos slides) · areia #D4B39A · creme #F7F1EC
+   ========================================================= */
+:root {
+    --vinho: rgb(97, 29, 29);
+    --vinho-escuro: #4a1616;
+    --vinho-claro: #7a2a2a;
+    --areia: #d4b39a;
+    --creme: #f7f1ec;
+    --texto: #2e1010;
+    --fonte-titulo: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    --fonte-corpo: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: var(--vinho);
+    color: var(--creme);
+    font-family: var(--fonte-corpo);
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Cabeçalho */
+.nav-bar {
+    background-color: rgba(74, 22, 22, 0.92);
+    border-bottom: 1px solid rgba(212, 179, 154, 0.25);
+    padding: 10px 40px;
+}
+.logo { height: 56px; }
+.topic { gap: 34px; }
+.topic a {
+    font-family: var(--fonte-corpo);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--creme);
+}
+.topic a:hover { color: var(--areia); }
+.dropdown-conteudo, .dropdown-cont {
+    background-color: var(--vinho-escuro);
+    border: 1px solid rgba(212, 179, 154, 0.25);
+    border-radius: 8px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    min-width: 240px;
+}
+.dropdown-conteudo a, .dropdown-cont a {
+    font-size: 13px;
+    letter-spacing: 0.6px;
+    text-transform: none;
+    padding: 12px 18px;
+}
+.dropdown-conteudo a:hover, .dropdown-cont a:hover {
+    background-color: var(--vinho-claro);
+    color: var(--areia) !important;
+}
+
+/* Banner (slide no topo de cada matéria) */
+.banner {
+    width: 100%;
+    background-color: var(--vinho);
+    display: flex;
+    justify-content: center;
+}
+.banner img {
+    display: block;
+    width: 100%;
+    max-width: 820px;
+    height: auto;
+}
+
+/* Botões de trimestre */
+.botoes-trimestre { margin: 0 0 28px 0 !important; }
+.btn-trimestre {
+    background: transparent;
+    color: var(--areia);
+    border: 1px solid var(--areia);
+    border-radius: 999px;
+    padding: 10px 26px;
+    font-family: var(--fonte-corpo);
+    font-size: 12px;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    margin: 5px 6px;
+    transition: all 0.25s ease;
+}
+.btn-trimestre:hover,
+.btn-trimestre:focus {
+    background: var(--areia);
+    color: var(--vinho-escuro);
+}
+
+/* Card de conteúdo */
+.card {
+    background-color: var(--creme);
+    color: var(--texto);
+    width: min(1180px, 92%);
+    padding: 48px 4%;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+    margin: 0 auto 40px auto;
+}
+.humanas-titulo1 {
+    font-family: var(--fonte-titulo);
+    font-size: 34px;
+    font-weight: 600;
+    color: var(--vinho);
+    margin: 10px 0 10px 0;
+    letter-spacing: 0.2px;
+}
+.humanas-titulo1 b, .humanas-titulo1 strong { font-weight: 600; }
+.humanas-descriçao1 {
+    font-family: var(--fonte-corpo);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--vinho-claro);
+    margin: 22px 0 10px 0;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(97, 29, 29, 0.2);
+}
+.humanas-texto1 {
+    font-family: var(--fonte-corpo);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.75;
+    color: #3d2323;
+}
+.card hr {
+    border: none;
+    height: 1px;
+    background: rgba(97, 29, 29, 0.18);
+    margin: 48px 0;
+}
+.activity-wrapper, .carousel { border-radius: 12px !important; }
+.card .bnt-link { margin-top: 6px; }
+
+/* Botões */
+.bnt-link {
+    background-color: var(--vinho);
+    color: var(--creme);
+    font-family: var(--fonte-corpo);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    border: 1px solid var(--vinho);
+    border-radius: 999px;
+    padding: 12px 28px;
+    transition: all 0.25s ease;
+}
+.bnt-link:hover {
+    background-color: var(--vinho-escuro);
+    color: var(--areia);
+}
+
+/* Página inicial */
+.sobre-mim {
+    width: min(1180px, 92%);
+    margin: 50px auto 70px auto;
+    padding: 56px;
+    background: var(--creme);
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+    gap: 56px;
+    align-items: center;
+}
+.texto {
+    width: 56%;
+    font-family: var(--fonte-corpo);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.8;
+    color: #3d2323;
+    text-align: left;
+}
+.texto h2 {
+    font-family: var(--fonte-titulo);
+    font-size: 40px;
+    font-weight: 600;
+    color: var(--vinho);
+    margin-bottom: 22px;
+}
+.tituloob {
+    font-family: var(--fonte-titulo);
+    font-size: 30px !important;
+    font-weight: 600 !important;
+    text-align: left !important;
+    margin: 34px 0 14px 0 !important;
+}
+.foto-perfil { width: 40%; }
+.foto-perfil img {
+    max-width: 380px;
+    border-radius: 16px;
+    box-shadow: 0 18px 40px rgba(97, 29, 29, 0.35);
+    outline: 1px solid rgba(97, 29, 29, 0.15);
+    outline-offset: 10px;
+}
+.curriculo, .portfolio {
+    font-family: var(--fonte-titulo);
+    font-size: 36px;
+    font-weight: 600;
+    color: var(--areia);
+    margin: 70px 20px;
+}
+.curriculo { margin-bottom: 30px; }
+.curriculo h2, .portfolio h2 { letter-spacing: 0.3px; }
+.container-cv, .container-pf {
+    border-radius: 14px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    margin: 30px auto;
+    background-color: var(--vinho-escuro);
+}
+.curriculo .bnt-link, .portfolio .bnt-link {
+    background: transparent;
+    color: var(--areia);
+    border: 1px solid var(--areia);
+}
+.curriculo .bnt-link:hover, .portfolio .bnt-link:hover {
+    background: var(--areia);
+    color: var(--vinho-escuro);
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--vinho-escuro);
+    border-top: 1px solid rgba(212, 179, 154, 0.25);
+    padding: 36px 10px 26px;
+    margin-top: 40px;
+    font-size: 13px;
+    color: rgba(247, 241, 236, 0.75);
+}
+footer h3 {
+    font-family: var(--fonte-titulo);
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--areia);
+}
+footer .logo-icon {
+    width: 38px;
+    height: 38px;
+    opacity: 0.85;
+    margin-bottom: 18px;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+footer .logo-icon:hover { opacity: 1; transform: translateY(-2px); }
+
+/* =========================================
+   ATIVIDADES EXTRAS (slide de um lado, descrição do outro, alternando)
+   ========================================= */
+.pagina-titulo {
+    text-align: center;
+    padding: 20px 20px 36px;
+}
+.pagina-titulo h1 {
+    font-family: var(--fonte-titulo);
+    font-size: 44px;
+    font-weight: 600;
+    color: var(--areia);
+}
+.pagina-titulo p {
+    margin-top: 10px;
+    font-size: 14px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: rgba(247, 241, 236, 0.7);
+}
+.extras-lista {
+    width: min(1180px, 92%);
+    margin: 0 auto 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+.extra-item {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    background: var(--creme);
+    color: var(--texto);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+/* 1º item: descrição à esquerda, slide à direita (ordem natural do HTML);
+   2º item: invertido; e assim por diante */
+.extra-item:nth-child(even) { flex-direction: row-reverse; }
+.extra-texto { flex: 1 1 42%; }
+.extra-media {
+    flex: 1 1 58%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.extra-media .activity-wrapper {
+    max-width: 100%;
+    margin: 0 0 16px 0;
+    box-shadow: 0 8px 24px rgba(97, 29, 29, 0.25);
+    overflow: hidden;
+    border-radius: 12px;
+    background: var(--vinho);
+}
+.extra-numero {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--vinho-claro);
+}
+.extra-texto .humanas-titulo1 { text-align: left; margin: 8px 0 14px; }
+.extra-texto .humanas-texto1 { width: 100%; text-align: left; margin: 0; }
+.slide-vazio {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    color: var(--areia);
+    font-size: 13px;
+    letter-spacing: 1px;
+    border: 1px dashed var(--areia);
+    border-radius: 12px;
+}
+
+@media (max-width: 900px) {
+    .nav-bar { padding: 10px 16px; flex-wrap: wrap; gap: 8px; }
+    .topic { gap: 16px; flex-wrap: wrap; }
+    .sobre-mim { flex-direction: column; padding: 28px; gap: 28px; }
+    .texto, .foto-perfil { width: 100%; }
+    .extra-item, .extra-item:nth-child(even) { flex-direction: column; padding: 24px; gap: 24px; }
+    .extra-texto, .extra-media { flex: 1 1 100%; width: 100%; }
+    .humanas-titulo1 { font-size: 28px; }
+    .pagina-titulo h1 { font-size: 32px; }
+}
+
+/* Carrossel das Atividades Extras */
+.extra-media .carousel { box-shadow: 0 8px 24px rgba(97, 29, 29, 0.25); margin-bottom: 16px; }
+.extra-media .carousel .btn {
+    background-color: rgba(74, 22, 22, 0.75);
+    border: 1px solid rgba(212, 179, 154, 0.5);
+    color: var(--areia);
+    width: 42px; height: 42px; padding: 0;
+    display: flex; align-items: center; justify-content: center;
+}
+.extra-media .carousel .btn:hover { background-color: var(--vinho); }
+.carousel-dots {
+    position: absolute;
+    bottom: 12px; left: 0; right: 0;
+    display: flex; justify-content: center; gap: 8px;
+}
+.carousel-dots button {
+    width: 9px; height: 9px; padding: 0;
+    border-radius: 50%;
+    border: 1px solid var(--areia);
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.carousel-dots button.ativo { background: var(--areia); width: 22px; border-radius: 6px; }

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="fotos/logo.png">
+    <title>Atividades Extras - Júlia Veríssimo</title>
+</head>
+
+<body>
+
+    <header class="nav-bar">
+        <a href="index.html"><img class="logo" src="fotos/logo.png" alt="Minha_Logo"></a>
+        <nav>
+            <ul class="topic">
+                <li><a href="index.html">Início</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn" onclick="toggleMenu(event, 'dropdown-menu')">Ensino Médio<span
+                            class="drseta">▼</span></a>
+                    <div class="dropdown-conteudo" id="dropdown-menu">
+                        <a href="Materias/linguagens.html">Linguagens</a>
+                        <a href="Materias/matematica.html">Matemática</a>
+                        <a href="Materias/ciencias.html">Ciências da Natureza</a>
+                        <a href="Materias/humanas.html">Ciências Humanas</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="dropbt" onclick="toggleMenu(event, 'dropdown-men')">Técnico<span
+                            class="drseta">▼</span></a>
+                    <div class="dropdown-cont" id="dropdown-men">
+                        <a href="Materias/modelagem.html">Modelagem de Sistemas</a>
+                        <a href="Materias/iot.html">Internet das Coisas</a>
+                        <a href="Materias/banco.html">Banco de Dados</a>
+                        <a href="Materias/aplicativos.html">Programação de Aplicativos</a>
+                        <a href="Materias/desenvolvimento.html">Desenvolvimento de Sistemas</a>
+                        <a href="Materias/testesistemas.html">Teste de Sistemas</a>
+                        <a href="Materias/implementacao.html">Implantação de Sistemas</a>
+                    </div>
+                </li>
+                <li><a href="atividades-extras.html">Atividades Extras</a></li>
+                <li><a href="#Contatos">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="pagina-titulo">
+        <h1>Atividades Extras</h1>
+        <p>Projetos e experiências além da sala de aula</p>
+    </section>
+
+    <div class="extras-lista">
+        <!-- Atividade extra 1: troque o texto e o link do slide (Canva: .../view?embed) -->
+        <article class="extra-item">
+            <div class="extra-texto">
+                <span class="extra-numero">Atividade extra 1</span>
+                <h2 class="humanas-titulo1">Título da atividade</h2>
+                <p class="humanas-texto1">Escreva aqui a descrição da atividade: o que foi feito, qual era o objetivo e o que você aprendeu com a experiência.</p>
+            </div>
+            <div class="extra-media">
+                <div class="activity-wrapper">
+                    <!-- Para ativar: apague a div "slide-vazio" e descomente o iframe com o link do seu slide -->
+                    <!-- <iframe class="activity-iframe" loading="lazy" title="Atividade extra 1" src="COLE-AQUI-O-LINK-DO-SLIDE" allowfullscreen></iframe> -->
+                    <div class="slide-vazio">Slide da atividade — cole o link do Canva no código</div>
+                </div>
+                <div class="bnt-cv"><a class="bnt-link" href="#" target="_blank" rel="noopener noreferrer">Ver Atividade</a></div>
+            </div>
+        </article>
+
+        <!-- Atividade extra 2: troque o texto e o link do slide (Canva: .../view?embed) -->
+        <article class="extra-item">
+            <div class="extra-texto">
+                <span class="extra-numero">Atividade extra 2</span>
+                <h2 class="humanas-titulo1">Título da atividade</h2>
+                <p class="humanas-texto1">Escreva aqui a descrição da atividade: o que foi feito, qual era o objetivo e o que você aprendeu com a experiência.</p>
+            </div>
+            <div class="extra-media">
+                <div class="activity-wrapper">
+                    <!-- Para ativar: apague a div "slide-vazio" e descomente o iframe com o link do seu slide -->
+                    <!-- <iframe class="activity-iframe" loading="lazy" title="Atividade extra 2" src="COLE-AQUI-O-LINK-DO-SLIDE" allowfullscreen></iframe> -->
+                    <div class="slide-vazio">Slide da atividade — cole o link do Canva no código</div>
+                </div>
+                <div class="bnt-cv"><a class="bnt-link" href="#" target="_blank" rel="noopener noreferrer">Ver Atividade</a></div>
+            </div>
+        </article>
+
+        <!-- Atividade extra 3 (CARROSSEL): troque as fotos, o texto e adicione/remova <img> à vontade -->
+        <article class="extra-item">
+            <div class="extra-texto">
+                <span class="extra-numero">Atividade extra 3</span>
+                <h2 class="humanas-titulo1">Título da atividade</h2>
+                <p class="humanas-texto1">Escreva aqui a descrição da atividade: o que foi feito, qual era o objetivo e o que você aprendeu com a experiência.</p>
+            </div>
+            <div class="extra-media">
+                <div class="carousel" data-carousel>
+                    <div class="carousel-slides">
+                        <img src="fotos/mural1.jpeg" alt="Foto 1 da atividade" loading="lazy">
+                        <img src="fotos/mural2.jpeg" alt="Foto 2 da atividade" loading="lazy">
+                        <img src="fotos/mural3.jpeg" alt="Foto 3 da atividade" loading="lazy">
+                        <img src="fotos/mural4.jpeg" alt="Foto 4 da atividade" loading="lazy">
+                    </div>
+                    <button type="button" class="btn prev" aria-label="Anterior">&#10094;</button>
+                    <button type="button" class="btn next" aria-label="Próximo">&#10095;</button>
+                    <div class="carousel-dots"></div>
+                </div>
+            </div>
+        </article>
+    </div>
+
+    <footer id="Contatos">
+        <h3>Contatos</h3>
+        <ul>
+            <li><a href="https://www.linkedin.com/in/j%C3%BAlia-ver%C3%ADssimo-a269a0380/" target="_blank"><img
+                        class="logo-icon" src="fotos/linkedin.png" alt="LinkedIn"></a></li>
+            <li><a href="https://www.instagram.com/jufalcaov/" target="_blank"><img class="logo-icon"
+                        src="fotos/instagram.png" alt="Instagram"></a></li>
+            <li><a href="https://github.com/juliaverissimo" target="_blank"><img class="logo-icon"
+                        src="fotos/github.png" alt="GitHub"></a></li>
+        </ul>
+        &copy Site desenvolvido por Júlia Veríssimo, com fins educativos. Todos os direitos reservados.
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
