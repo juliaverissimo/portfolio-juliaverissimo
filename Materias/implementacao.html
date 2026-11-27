@@ -5,10 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="../style.css">
     <link rel="icon" type="image/x-icon" href="../fotos/logo.png">
-    <title>Implantação de Sistemas</title>
+    <title>Teste de sistemas</title>
 </head>
 
 <body>
@@ -47,13 +49,69 @@
         </nav>
     </header>
 
-    <div class="banner"><img src="../fotos/banner-implementacao.png" alt="Teste de Sistemas"></div>
+    <div class="banner"><img src="../fotos/banner-testesistemas.png" alt="Teste de Sistemas"></div>
+
+    <div class="botoes-trimestre">
+        <button class="btn-trimestre" onclick="mostrarTrimestre(3)">3º Trimestre</button>
+    </div>
 
     <div class="card">
-        <section class="materia-secao">
-            <h2 class="humanas-titulo1">Em breve</h2>
-            <p class="humanas-texto1">As atividades desta unidade curricular serão publicadas aqui.</p>
-        </section>
+
+        <div id="tri3" class="trimestre" style="display:none;">
+            <section class="materia-secao">
+                <h2 class="humanas-titulo1"><b><strong>Hackathon</strong></b></h2>
+                <div class="materia-layout">
+                    <div class="materia-media">
+                        <!-- // botão abrir site -->
+                        <div class="site-embed">
+                            <iframe src="https://tech-sc.vercel.app/" title="Literatura Digital" loading="lazy"
+                                allowfullscreen></iframe>
+                        </div>
+                        <div class="bnt-cv">
+                            <a class="bnt-link" href="https://tech-sc.vercel.app/" target="_blank"
+                                rel="noopener noreferrer">Abrir em tela cheia</a>
+                        </div>
+
+                        <!-- //botão abrir github -->
+
+                        <div class="bnt-cv">
+                            <a class="bnt-link" href="https://github.com/caetanorocha1113/tech" target="_blank"
+                                rel="noopener noreferrer">Acesso para o repositório no GitHub</a>
+                        </div>
+
+                        <!-- //botao abrir video -->
+
+                        <div class="bnt-cv">
+                            <a class="bnt-link"
+                                href="https://drive.google.com/file/d/1oa8Sx5KveVGAU-KGoKnJ9WbH4h1bCEU3/view?usp=drive_link"
+                                target="_blank" rel="noopener noreferrer">Ver Atividade</a>
+                        </div>
+
+                    </div>
+                    <div class="materia-texto">
+                        <section>
+                            <h2 class="humanas-descriçao1">Descrição:</h2>
+                            <p class="humanas-texto1">
+                                A atividade consistiu na ideação e estruturação do planejamento estratégico para o
+                                Desafio Florianópolis, focado em conectar o interesse dos jovens a empresas
+                                patrocinadoras de conteúdos de tecnologia e inovação. Como solução, foi desenvolvido o
+                                projeto TECH CONECTA, detalhado por meio da ferramenta de gestão 5W2H, que propõe um
+                                modelo de negócios B2B autossustentável baseado em desafios gamificados, cotas de
+                                patrocínio, open innovation e geração de valor real em branding e atração de talentos,
+                                alinhado aos canais de mídia do TECH SC (NSC).
+                                <br>
+                                <br>
+                                A atividade possibilitou aplicar na prática ferramentas de gestão, planejamento de
+                                projetos e modelagem de negócios para solucionar um problema real do mercado de
+                                comunicação e tecnologia. Além disso, o desenvolvimento do plano estratégico contribuiu
+                                para aprimorar a visão empreendedora, o pensamento crítico, o trabalho em equipe e a
+                                capacidade de estruturar propostas comerciais viáveis e escaláveis.
+                            </p>
+                        </section>
+                    </div>
+                </div>
+            </section>
+        </div>
     </div>
     <footer id="Contatos">
         <h3>Contatos</h3>
