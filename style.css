@@ -800,7 +800,7 @@ footer .logo-icon {
 footer .logo-icon:hover { opacity: 1; transform: translateY(-2px); }
 
 /* =========================================
-   ATIVIDADES EXTRAS (slide de um lado, descrição do outro, alternando)
+   ATIVIDADES EXTRAS
    ========================================= */
 .pagina-titulo {
     text-align: center;
@@ -836,8 +836,7 @@ footer .logo-icon:hover { opacity: 1; transform: translateY(-2px); }
     border-radius: 20px;
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
 }
-/* 1º item: descrição à esquerda, slide à direita (ordem natural do HTML);
-   2º item: invertido; e assim por diante */
+
 .extra-item:nth-child(even) { flex-direction: row-reverse; }
 .extra-texto { flex: 1 1 42%; }
 .extra-media {
@@ -889,7 +888,6 @@ footer .logo-icon:hover { opacity: 1; transform: translateY(-2px); }
     .pagina-titulo h1 { font-size: 32px; }
 }
 
-/* Carrossel das Atividades Extras */
 .extra-media .carousel { box-shadow: 0 8px 24px rgba(97, 29, 29, 0.25); margin-bottom: 16px; }
 .extra-media .carousel .btn {
     background-color: rgba(74, 22, 22, 0.75);
@@ -914,7 +912,6 @@ footer .logo-icon:hover { opacity: 1; transform: translateY(-2px); }
 }
 .carousel-dots button.ativo { background: var(--areia); width: 22px; border-radius: 6px; }
 
-/* Site incorporado (iframe) */
 .materia-media .site-embed,
 .site-embed {
     width: 100%;
@@ -933,7 +930,6 @@ footer .logo-icon:hover { opacity: 1; transform: translateY(-2px); }
     display: block;
 }
 
-/* Coluna do site mais larga que a do texto */
 .materia-media:has(.site-embed) { flex: 1 1 55%; }
 
 @media (max-width: 900px) {
@@ -941,7 +937,7 @@ footer .logo-icon:hover { opacity: 1; transform: translateY(-2px); }
 }
 
 /* =========================================
-   GALERIA "Um pouco mais de mim" (dentro do card Sobre mim)
+   GALERIA
    ========================================= */
 .sobre-mim { flex-wrap: wrap; }
 .sobre-mim .texto { flex: 1 1 0; min-width: 0; width: auto; }
@@ -957,7 +953,6 @@ footer .logo-icon:hover { opacity: 1; transform: translateY(-2px); }
     border-top: 1px solid rgba(97, 29, 29, 0.18);
     position: relative;
 }
-/* losango decorativo no meio da linha divisória */
 .galeria::before {
     content: "";
     position: absolute;
@@ -1014,7 +1009,6 @@ footer .logo-icon:hover { opacity: 1; transform: translateY(-2px); }
 .polaroid[data-pos="0"]:hover { transform: rotate(0deg) translateY(-4px); }
 .polaroid[data-pos="1"] { opacity: 1; pointer-events: auto; z-index: 2; transform: rotate(5deg) translate(18px, 6px); }
 .polaroid[data-pos="2"] { opacity: 1; pointer-events: auto; z-index: 1; transform: rotate(-7deg) translate(-16px, 12px); }
-/* fitinha adesiva no topo da foto da frente */
 .polaroid[data-pos="0"]::after {
     content: "";
     position: absolute;
@@ -1102,3 +1096,114 @@ footer .logo-icon:hover { opacity: 1; transform: translateY(-2px); }
     .galeria-info { width: 100%; }
     .galeria-atual { font-size: 64px; }
 }
+
+
+/* =========================================
+   GUIA DE APRESENTAÇÃO
+   ========================================= */
+.guia-lista {
+    width: min(1560px, 95%);
+    margin: 0 auto 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+}
+.guia-materia {
+    background: var(--creme);
+    color: var(--texto);
+    padding: 64px 72px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+.guia-materia-topo {
+    text-align: center;
+    margin-bottom: 36px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid rgba(97, 29, 29, 0.18);
+    position: relative;
+}
+.guia-materia-topo::after {
+    content: "";
+    position: absolute;
+    bottom: -6px; left: 50%;
+    width: 11px; height: 11px;
+    background: var(--areia);
+    border: 1px solid var(--vinho);
+    transform: translateX(-50%) rotate(45deg);
+}
+.guia-materia-topo h2 {
+    font-family: var(--fonte-titulo);
+    font-size: 46px;
+    font-weight: 600;
+    color: var(--vinho);
+    margin-top: 6px;
+}
+.guia-linha {
+    display: flex;
+    align-items: flex-start;
+    gap: 64px;
+}
+.guia-materia:nth-child(even) .guia-linha { flex-direction: row-reverse; }
+.guia-linha + .guia-linha {
+    margin-top: 56px;
+    padding-top: 56px;
+    border-top: 1px dashed rgba(97, 29, 29, 0.22);
+}
+.guia-texto { flex: 1 1 38%; }
+.guia-slide { flex: 1 1 62%; min-width: 0; }
+.guia-slide .activity-wrapper {
+    max-width: 100%;
+    margin: 0;
+    overflow: hidden;
+    background: var(--vinho);
+    box-shadow: 0 8px 24px rgba(97, 29, 29, 0.25);
+}
+.guia-texto .humanas-titulo1 { text-align: left; font-size: 34px; margin: 8px 0 16px; }
+.guia-texto .humanas-texto1 { width: 100%; text-align: left; margin: 0; font-size: 17px; line-height: 1.8; }
+
+.guia-habilidades {
+    margin-top: 20px;
+    padding: 16px 20px;
+    background: rgba(212, 179, 154, 0.22);
+    border-left: 3px solid var(--areia);
+    border-radius: 0 12px 12px 0;
+}
+.guia-habilidades h4 {
+    font-family: var(--fonte-titulo);
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--vinho);
+    margin: 0 0 10px;
+}
+.guia-habilidades ul { list-style: none; margin: 0; padding: 0; }
+.guia-habilidades li {
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 7px;
+    font-size: 15.5px;
+    line-height: 1.65;
+    color: #3d2323;
+}
+.guia-habilidades li::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 0.65em;
+    width: 7px; height: 7px;
+    background: var(--vinho);
+    transform: rotate(45deg);
+}
+
+@media (max-width: 900px) {
+    .guia-materia { padding: 24px; }
+    .guia-texto .humanas-titulo1 { font-size: 28px; }
+    .guia-texto .humanas-texto1 { font-size: 15px; }
+    .guia-materia-topo h2 { font-size: 30px; }
+    .guia-linha,
+    .guia-materia:nth-child(even) .guia-linha { flex-direction: column; gap: 24px; }
+    .guia-texto, .guia-slide { flex: 1 1 100%; width: 100%; }
+    .guia-slide { order: -1; }
+}
+
+.guia-slide .bnt-cv { text-align: center; margin: 0; }
+
+.activity-wrapper.alto::before { padding-top: 70%; }
