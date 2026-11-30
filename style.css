@@ -939,3 +939,166 @@ footer .logo-icon:hover { opacity: 1; transform: translateY(-2px); }
 @media (max-width: 900px) {
     .site-embed { height: 440px; }
 }
+
+/* =========================================
+   GALERIA "Um pouco mais de mim" (dentro do card Sobre mim)
+   ========================================= */
+.sobre-mim { flex-wrap: wrap; }
+.sobre-mim .texto { flex: 1 1 0; min-width: 0; width: auto; }
+.sobre-mim .foto-perfil { flex: 0 0 38%; width: auto; }
+
+.galeria {
+    flex: 0 0 100%;
+    display: flex;
+    align-items: center;
+    gap: 64px;
+    margin-top: 8px;
+    padding-top: 56px;
+    border-top: 1px solid rgba(97, 29, 29, 0.18);
+    position: relative;
+}
+/* losango decorativo no meio da linha divisória */
+.galeria::before {
+    content: "";
+    position: absolute;
+    top: -6px; left: 50%;
+    width: 11px; height: 11px;
+    background: var(--areia);
+    border: 1px solid var(--vinho);
+    transform: translateX(-50%) rotate(45deg);
+}
+
+.galeria-palco {
+    position: relative;
+    flex: 0 0 40%;
+    max-width: 380px;
+    aspect-ratio: 4 / 4.8;
+    margin: 0 auto;
+}
+.polaroid {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    padding: 12px 12px 0;
+    background: #fffdfb;
+    border-radius: 6px;
+    box-shadow: 0 14px 34px rgba(97, 29, 29, 0.28);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.6s cubic-bezier(.2, .8, .2, 1), opacity 0.5s ease;
+    opacity: 0;
+    pointer-events: none;
+    transform: scale(.9);
+    z-index: 0;
+    cursor: pointer;
+}
+.polaroid img {
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+    object-fit: cover;
+    border-radius: 3px;
+    display: block;
+}
+.polaroid figcaption {
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--fonte-titulo);
+    font-style: italic;
+    font-size: 17px;
+    color: var(--vinho);
+}
+.polaroid[data-pos="0"] { opacity: 1; pointer-events: auto; z-index: 3; transform: rotate(-2deg); cursor: default; }
+.polaroid[data-pos="0"]:hover { transform: rotate(0deg) translateY(-4px); }
+.polaroid[data-pos="1"] { opacity: 1; pointer-events: auto; z-index: 2; transform: rotate(5deg) translate(18px, 6px); }
+.polaroid[data-pos="2"] { opacity: 1; pointer-events: auto; z-index: 1; transform: rotate(-7deg) translate(-16px, 12px); }
+/* fitinha adesiva no topo da foto da frente */
+.polaroid[data-pos="0"]::after {
+    content: "";
+    position: absolute;
+    top: -12px; left: 50%;
+    width: 84px; height: 24px;
+    transform: translateX(-50%) rotate(-3deg);
+    background: rgba(212, 179, 154, 0.8);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+.galeria-info { flex: 1; min-width: 0; }
+.galeria-rotulo {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--vinho-claro);
+}
+.galeria-num {
+    font-family: var(--fonte-titulo);
+    color: var(--vinho);
+    margin: 10px 0 4px;
+    line-height: 1;
+}
+.galeria-atual { font-size: 84px; font-weight: 600; }
+.galeria-total { font-size: 20px; margin-left: 6px; color: var(--areia); }
+.galeria-titulo {
+    font-family: var(--fonte-titulo);
+    font-size: 30px;
+    font-weight: 600;
+    color: var(--vinho);
+    margin: 0 0 12px;
+}
+.galeria-titulo::after {
+    content: "";
+    display: block;
+    width: 48px; height: 3px;
+    margin-top: 12px;
+    background: var(--areia);
+    border-radius: 2px;
+}
+.galeria-texto {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #3d2323;
+    min-height: 108px;
+    margin: 0 0 24px;
+}
+.galeria-titulo, .galeria-texto, .galeria-atual { transition: opacity 0.25s ease, transform 0.25s ease; }
+.galeria-info.troca .galeria-titulo,
+.galeria-info.troca .galeria-texto,
+.galeria-info.troca .galeria-atual { opacity: 0; transform: translateY(8px); }
+
+.galeria-controles { display: flex; align-items: center; gap: 16px; }
+.galeria-btn {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    border: 1px solid var(--vinho);
+    background: transparent;
+    color: var(--vinho);
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.galeria-btn:hover { background: var(--vinho); color: var(--areia); }
+.galeria-barra {
+    flex: 1;
+    height: 3px;
+    border-radius: 2px;
+    background: rgba(97, 29, 29, 0.15);
+    overflow: hidden;
+}
+.galeria-barra span {
+    display: block;
+    height: 100%;
+    background: var(--vinho);
+    border-radius: 2px;
+    transition: width 0.5s ease;
+}
+
+@media (max-width: 900px) {
+    .sobre-mim .texto, .sobre-mim .foto-perfil { flex: 0 0 auto; }
+    .galeria { flex: 0 0 auto; width: 100%; flex-direction: column; gap: 36px; padding-top: 40px; }
+    .galeria-palco { flex: 0 0 auto; width: 80%; }
+    .galeria-info { width: 100%; }
+    .galeria-atual { font-size: 64px; }
+}
