@@ -622,6 +622,16 @@ body {
     height: auto;
 }
 
+
+
+/* Banner com proporção fixa (Atividades Extras e Guia): mesmo tamanho dos banners das matérias.
+   Se precisar ajustar, mude só o aspect-ratio abaixo. */
+.banner-fixo img {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: center;
+}
+
 /* Botões de trimestre */
 .botoes-trimestre { margin: 0 0 28px 0 !important; }
 .btn-trimestre {
@@ -1207,3 +1217,149 @@ footer .logo-icon:hover { opacity: 1; transform: translateY(-2px); }
 .guia-slide .bnt-cv { text-align: center; margin: 0; }
 
 .activity-wrapper.alto::before { padding-top: 70%; }
+
+
+/* =========================================
+   GUIA — distribuição das atividades (v2)
+   Título em cima, texto + slide lado a lado,
+   habilidades em faixa larga embaixo.
+   ========================================= */
+.guia-materia { padding: 56px 60px; }
+
+.guia-linha {
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    grid-template-areas:
+        "cab cab"
+        "texto slide"
+        "hab hab";
+    column-gap: 56px;
+    row-gap: 28px;
+    align-items: center;
+}
+/* linhas pares da lista de matérias: slide à esquerda */
+.guia-materia:nth-child(even) .guia-linha {
+    flex-direction: initial;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    grid-template-areas:
+        "cab cab"
+        "slide texto"
+        "hab hab";
+}
+.guia-cabecalho { grid-area: cab; }
+.guia-texto     { grid-area: texto; flex: initial; min-width: 0; }
+.guia-slide     { grid-area: slide; flex: initial; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+.guia-habilidades { grid-area: hab; margin-top: 4px; }
+
+.guia-cabecalho .extra-numero { display: block; }
+.guia-cabecalho .humanas-titulo1 {
+    text-align: left;
+    font-size: 36px;
+    margin: 6px 0 0;
+}
+.guia-texto .humanas-texto1 { font-size: 16.5px; line-height: 1.75; }
+
+.guia-slide .activity-wrapper { margin: 0; }
+.guia-slide .bnt-cv { margin: 0; text-align: center; }
+
+/* linha com 2 slides empilhados (Atividade 05): texto acompanha a rolagem */
+.guia-linha--duplo { align-items: start; }
+.guia-linha--duplo .guia-texto { position: sticky; top: 100px; align-self: start; }
+
+/* habilidades em 2 colunas quando há espaço */
+.guia-habilidades { padding: 20px 28px; }
+.guia-habilidades ul { columns: 2; column-gap: 48px; }
+.guia-habilidades li { break-inside: avoid; }
+
+@media (max-width: 1100px) {
+    .guia-materia { padding: 40px 32px; }
+    .guia-linha, .guia-materia:nth-child(even) .guia-linha { column-gap: 36px; }
+    .guia-cabecalho .humanas-titulo1 { font-size: 30px; }
+}
+@media (max-width: 900px) {
+    .guia-materia { padding: 24px; }
+    .guia-linha,
+    .guia-materia:nth-child(even) .guia-linha {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "cab"
+            "slide"
+            "texto"
+            "hab";
+        row-gap: 20px;
+    }
+    .guia-slide { order: initial; }
+    .guia-cabecalho .humanas-titulo1 { font-size: 26px; }
+    .guia-texto .humanas-texto1 { font-size: 15px; }
+    .guia-habilidades { padding: 16px 18px; }
+    .guia-habilidades ul { columns: 1; }
+    .guia-linha--duplo .guia-texto { position: static; }
+}
+
+/* =========================================
+   RODAPÉ — contatos (v2)
+   Funciona com o HTML atual de todas as páginas.
+   ========================================= */
+footer {
+    padding: 48px 20px 30px;
+    margin-top: 56px;
+    background:
+        linear-gradient(180deg, rgba(212, 179, 154, 0.06), rgba(212, 179, 154, 0) 60%),
+        var(--vinho-escuro);
+    letter-spacing: 0.3px;
+    line-height: 1.6;
+}
+footer h3 {
+    font-size: 26px;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+footer h3::after {
+    content: "";
+    display: block;
+    width: 48px;
+    height: 1px;
+    margin: 14px auto 0;
+    background: var(--areia);
+    opacity: 0.7;
+}
+footer ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    max-width: 420px;
+    margin: 26px auto 24px;
+    padding: 0 0 28px;
+    list-style: none;
+    border-bottom: 1px solid rgba(212, 179, 154, 0.2);
+}
+footer ul li { display: block; margin: 0; }
+footer ul li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    border: 1px solid rgba(212, 179, 154, 0.45);
+    background: rgba(247, 241, 236, 0.06);
+    transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+footer ul li a:hover,
+footer ul li a:focus-visible {
+    transform: translateY(-4px);
+    background: rgba(212, 179, 154, 0.2);
+    border-color: var(--areia);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.35);
+    outline: none;
+}
+footer ul li a .logo-icon {
+    width: 24px;
+    height: 24px;
+    margin: 0;
+    object-fit: contain;
+    opacity: 0.95;
+}
+footer ul li a:hover .logo-icon { opacity: 1; transform: none; }
+
